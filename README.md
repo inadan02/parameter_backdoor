@@ -1,4 +1,4 @@
-# Towards Backdoor Stealthiness in Model Parameter Space
+# Towards Backdoor Stealthiness in Model Parameter Space (GROND)
 
 ## Environment settings
 check requirements.txt
